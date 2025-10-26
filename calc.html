@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator Project</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+
+    <div class="calc-container">
+      
+        <div class="calc__screen">
+            <input type="text" class="calc__input">
+        </div>
+    
+        <ul class="calc__menu">
+            <li class='calc__menu-item_color1'>C</li>
+            <li class='calc__menu-item_color1'>+/-</li>
+            <li class='calc__menu-item_color1'>&percnt;</li>
+            <li class='calc__menu-item_color2'>&divide;</li>
+            <li>7</li>
+            <li>8</li>
+            <li>9</li>
+            <li class='calc__menu-item_color2'>x</li>
+            <li>4</li>
+            <li>5</li>
+            <li>6</li>
+            <li class='calc__menu-item_color2'>&minus;</li>
+            <li>1</li>
+            <li>2</li>
+            <li>3</li>
+            <li class='calc__menu-item_color2'>&plus;</li>
+            <li>0</li>
+            <li>.</li>
+            <li class='calc__menu-item_color2'>&equals;</li>
+        </ul>
+        
+    </div>
+
+    <article class="comments__block">
+        <ul class="comments__list">
+            <h2 class="comments__list-title">Функции данного калькулятора</h2>
+            <li class="comments__list-item">Может выполнять все действия в цепочке, если знак действия одинаковый.<i> Например - "2+3+45+80" (не разобрался как сделать приоритеты вычислений. Попробовал свою идею, потом обратился к ИИ - код очень усложнился и я пришел к тому, что сложные выражения считаются правильно, а простые - нет).</i></li>
+            <li class="comments__list-item">Умеет считать проценты формата <i>число%</i>, <i>число * число%.</i> или <i>число + число%.</i></li>
+            <li class="comments__list-item">Вычисляет как целые, так и дробные числа с точкой.</li>
+            <li class="comments__list-item">При делении на ноль - <i>Ошибка</i></li>
+            <li class="comments__list-item">При <i><b>двойном клике</b></i> на экран калькулятора - позволяет изменять содержимое ввода. При нажатии клавиши <b>Enter</b> - вычисляет результат <i>(из-за нереализованной цепочки - не может посчиать проценты при таком сценарии)</i></li>
+            <li class="comments__list-item">Если значения вводятся через <i><b>двойной клик</b></i> - позволяет вводить только цифры и нажимать <i><b>Enter, Backspace, а также +, -, *, /</b></i></li>
+            <li class="comments__list-item">Имеет функцию очистки <b>С</b>.</li>
+            
+        </ul>
+    </article>
+
+    <script src="calc.js"></script>
+</body>
+</html>
