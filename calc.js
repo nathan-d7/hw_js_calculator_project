@@ -25,7 +25,7 @@ let calculator = function() {
 
                     let key = event.key;
 
-                    let allowedKeys = ['+', '-', '*', '/', 'Enter', 'Backspace'];
+                    let allowedKeys = ['+', '-', '*', '/', '.', 'Enter', 'Backspace', 'ArrowLeft', 'ArrowRight'];
 
                     let isNumber = !isNaN(Number(key)) && key !== ' ';
                     let isAllowed = isNumber || allowedKeys.includes(key);
